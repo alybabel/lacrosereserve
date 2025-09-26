@@ -1,0 +1,7 @@
+INSERT INTO offres (titre, description, type, media_url, media_type) VALUES
+('Balade Quad 30 min', 'Profitez d’une balade en quad autour du lac pendant 30 minutes.', 'quad', 'images/quad1.jpg', 'image'),
+('Balade Quad 1h', 'Une heure complète d’aventure en quad.', 'quad', 'images/quad2.jpg', 'image'),
+('Découverte en pirogue', 'Une balade paisible en pirogue sur le lac.', 'pirogue', 'images/pirogue1.jpg', 'image'),
+('Restauration simple', 'Plat local typique avec boisson.', 'restauration_simple', 'images/repas1.jpg', 'image'),
+('Piscine + Resto', 'Détente à la piscine avec déjeuner.', 'piscine_restauration', 'images/piscine_repas.jpg', 'image'),
+('Chambre + Resto + Piscine', 'Nuitée complète avec services inclus.', 'chambre_restauration', 'images/chambre_repas.jpg', 'image');
